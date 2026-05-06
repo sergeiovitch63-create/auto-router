@@ -4,6 +4,8 @@
     { "source": "/glieres", "destination": "https://glieres.vercel.app" },
     { "source": "/glieres/:path*", "destination": "https://glieres.vercel.app/:path*" },
     { "source": "/foucher", "destination": "https://foucher.vercel.app" },
-    { "source": "/foucher/:path*", "destination": "https://foucher.vercel.app/:path*" }
+    { "source": "/foucher/:path*", "destination": "https://foucher.vercel.app/:path*" },
+    { "source": "/leman-moto-bateau", "destination": "https://leman-pi.vercel.app" },
+    { "source": "/leman-moto-bateau/:path*", "destination": "https://leman-pi.vercel.app/:path*" }
   ]
 }
