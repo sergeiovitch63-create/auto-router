@@ -8,6 +8,8 @@
     { "source": "/leman-moto-bateau", "destination": "https://leman-pi.vercel.app" },
     { "source": "/leman-moto-bateau/:path*", "destination": "https://leman-pi.vercel.app/:path*" },
     { "source": "/scuderia", "destination": "https://scuderia-jade.vercel.app" },
-    { "source": "/scuderia/:path*", "destination": "https://scuderia-jade.vercel.app/:path*" }
+    { "source": "/scuderia/:path*", "destination": "https://scuderia-jade.vercel.app/:path*" },
+    { "source": "/versoie", "destination": "https://versoie.vercel.app" },
+    { "source": "/versoie/:path*", "destination": "https://versoie.vercel.app/:path*" }
   ]
 }
